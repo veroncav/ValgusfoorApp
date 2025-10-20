@@ -12,51 +12,45 @@
                HorizontalOptions="Center" />
 
         <!-- Punane tuli -->
-        <Border x:Name="redLight"
-                BackgroundColor="Gray"
-                HeightRequest="100"
-                WidthRequest="100"
-                HorizontalOptions="Center">
-            <Border.StrokeShape>
-                <EllipseGeometry />
-            </Border.StrokeShape>
-            <Border.GestureRecognizers>
-                <TapGestureRecognizer Tapped="OnRedTapped" />
-            </Border.GestureRecognizers>
-        </Border>
+        <BoxView x:Name="redLight"
+                 BackgroundColor="Gray"
+                 HeightRequest="100"
+                 WidthRequest="100"
+                 CornerRadius="50"
+                 HorizontalOptions="Center" />
 
         <!-- Kollane tuli -->
-        <Border x:Name="yellowLight"
-                BackgroundColor="Gray"
-                HeightRequest="100"
-                WidthRequest="100"
-                HorizontalOptions="Center">
-            <Border.StrokeShape>
-                <EllipseGeometry />
-            </Border.StrokeShape>
-            <Border.GestureRecognizers>
-                <TapGestureRecognizer Tapped="OnYellowTapped" />
-            </Border.GestureRecognizers>
-        </Border>
+        <BoxView x:Name="yellowLight"
+                 BackgroundColor="Gray"
+                 HeightRequest="100"
+                 WidthRequest="100"
+                 CornerRadius="50"
+                 HorizontalOptions="Center" />
 
         <!-- Roheline tuli -->
-        <Border x:Name="greenLight"
-                BackgroundColor="Gray"
-                HeightRequest="100"
-                WidthRequest="100"
-                HorizontalOptions="Center">
-            <Border.StrokeShape>
-                <EllipseGeometry />
-            </Border.StrokeShape>
-            <Border.GestureRecognizers>
-                <TapGestureRecognizer Tapped="OnGreenTapped" />
-            </Border.GestureRecognizers>
-        </Border>
+        <BoxView x:Name="greenLight"
+                 BackgroundColor="Gray"
+                 HeightRequest="100"
+                 WidthRequest="100"
+                 CornerRadius="50"
+                 HorizontalOptions="Center" />
+
+        <!-- Taimer -->
+        <Label x:Name="timerLabel"
+               Text=""
+               FontSize="20"
+               HorizontalOptions="Center"
+               TextColor="Black" />
 
         <!-- Nupud -->
-        <HorizontalStackLayout Spacing="20" HorizontalOptions="Center">
+        <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
             <Button Text="Sisse" Clicked="OnTurnOnClicked" />
             <Button Text="Välja" Clicked="OnTurnOffClicked" />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+            <Button Text="Päevarežiim" Clicked="OnDayModeClicked" />
+            <Button Text="Öörežiim" Clicked="OnNightModeClicked" />
         </HorizontalStackLayout>
 
     </VerticalStackLayout>

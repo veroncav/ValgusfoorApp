@@ -1,0 +1,63 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ValgusfoorApp.ValgusfoorPage"
+             Title="Valgusfoor">
+
+    <VerticalStackLayout Padding="30" Spacing="20" BackgroundColor="LightGray">
+
+        <!-- Pealkiri -->
+        <Label x:Name="statusLabel"
+               Text="Vali valgus"
+               FontSize="24"
+               HorizontalOptions="Center" />
+
+        <!-- Punane tuli -->
+        <Border x:Name="redLight"
+                BackgroundColor="Gray"
+                HeightRequest="100"
+                WidthRequest="100"
+                HorizontalOptions="Center">
+            <Border.StrokeShape>
+                <EllipseGeometry />
+            </Border.StrokeShape>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnRedTapped" />
+            </Border.GestureRecognizers>
+        </Border>
+
+        <!-- Kollane tuli -->
+        <Border x:Name="yellowLight"
+                BackgroundColor="Gray"
+                HeightRequest="100"
+                WidthRequest="100"
+                HorizontalOptions="Center">
+            <Border.StrokeShape>
+                <EllipseGeometry />
+            </Border.StrokeShape>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnYellowTapped" />
+            </Border.GestureRecognizers>
+        </Border>
+
+        <!-- Roheline tuli -->
+        <Border x:Name="greenLight"
+                BackgroundColor="Gray"
+                HeightRequest="100"
+                WidthRequest="100"
+                HorizontalOptions="Center">
+            <Border.StrokeShape>
+                <EllipseGeometry />
+            </Border.StrokeShape>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnGreenTapped" />
+            </Border.GestureRecognizers>
+        </Border>
+
+        <!-- Nupud -->
+        <HorizontalStackLayout Spacing="20" HorizontalOptions="Center">
+            <Button Text="Sisse" Clicked="OnTurnOnClicked" />
+            <Button Text="Välja" Clicked="OnTurnOffClicked" />
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>
